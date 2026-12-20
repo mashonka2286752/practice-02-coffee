@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обслуживание кофемашин в Тюмени — частные мастера от 1130 ₽ | Profi.ru</title>
+  <meta name="description" content="Найдите частного мастера по ремонту и обслуживанию кофемашин в Тюмени. Цены от 1130 ₽. Бесплатно, с отзывами и гарантией.">
+  <style>
+    :root{--red:#e74c3c;--black:#1a1a1a;--bg:#f4f6f8;--txt:#333}
+    *{box-sizing:border-box}
+    body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:0;color:var(--txt);line-height:1.55}
+    .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+    header{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+    .logo{color:var(--red);font-weight:800;font-size:22px;text-decoration:none}
+    .city{color:#666;cursor:pointer}
+    .nav a{color:#333;text-decoration:none;margin-left:18px;font-size:14px}
+    .hero{padding:24px 0 8px}
+    .hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 12px;color:#111}
+    .hero p.lead{font-size:clamp(15px,2.2vw,18px);color:#555;margin:0 0 22px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:13px 26px;border-radius:8px;font-weight:700;text-decoration:none;font-size:15px;border:none;cursor:pointer}
+    .btn-red{background:var(--red);color:#fff}
+    .btn-black{background:var(--black);color:#fff}
+    h2{font-size:clamp(22px,3.5vw,30px);margin:36px 0 16px;color:#111}
+    /* Карточки преимуществ */
+    .adv{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:28px 0}
+    .adv .card{background:var(--bg);border-radius:12px;padding:20px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+    .adv h3{margin:0 0 8px;font-size:17px}
+    .adv p{margin:0;font-size:14px;color:#555}
+    .adv img{width:64px;height:64px;flex:none}
+    /* Список услуг */
+    .service-list{border:1px solid #e3e6ea;border-radius:12px;overflow:hidden}
+    .service-row{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid #e3e6ea;background:#fff}
+    .service-row:last-child{border-bottom:none}
+    .service-row a{color:#1a0dab;text-decoration:none;font-size:15px}
+    .service-row a:hover{text-decoration:underline}
+    .service-row .price{color:#555;font-size:14px;white-space:nowrap;margin-left:16px}
+    .show-more{text-align:center;padding:16px}
+    .show-more button{background:var(--bg);border:none;padding:10px 24px;border-radius:20px;cursor:pointer;font-size:14px}
+    /* Блок мастеров */
+    .masters-summary{background:var(--bg);border-radius:14px;padding:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;margin:28px 0}
+    .stat{text-align:center}
+    .stat .big{font-size:28px;font-weight:800;color:#111}
+    .stat .label{font-size:13px;color:#666}
+    /* Карточка мастера */
+    .master-card{border:1px solid #e3e6ea;border-radius:12px;padding:20px;margin-bottom:16px;display:flex;gap:20px;flex-wrap:wrap}
+    .master-card .avatar{width:80px;height:80px;border-radius:50%;object-fit:cover;background:#ddd}
+    .master-card .info{flex:1;min-width:240px}
+    .master-card .name{font-size:18px;font-weight:700;margin:0 0 4px}
+    .master-card .role{font-size:13px;color:#666}
+    .master-card .meta{display:flex;gap:16px;align-items:center;margin:8px 0;font-size:14px}
+    .master-card .badge{display:inline-flex;align-items:center;gap:4px;color:#2e7d32;font-size:13px}
+    .review{border-top:1px solid #e3e6ea;margin-top:12px;padding-top:12px}
+    .review .author{font-weight:700;font-size:14px}
+    .review .stars{color:#ffc107}
+    .review .text{font-size:14px;color:#555;margin:6px 0}
+    /* Форма */
+    .form{background:var(--bg);border-radius:14px;padding:26px;max-width:520px;margin:32px auto}
+    .form label{display:block;font-size:14px;margin:10px 0 4px}
+    .form input,.form select{width:100%;padding:11px;border:1px solid #ccc;border-radius:6px;font-size:15px}
+    .form button{width:100%;margin-top:16px}
+    footer{background:#1a1a1a;color:#fff;text-align:center;padding:22px;margin-top:40px;font-size:14px}
+    @media(max-width:560px){
+      .adv{grid-template-columns:1fr}
+      .masters-summary{flex-direction:column;align-items:flex-start}
+      .master-card{flex-direction:column}
+      .nav a{margin-left:10px}
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a href="/" class="logo" aria-label="Profi.ru — главная">профи.ру</a>
+    <span class="city" aria-label="Выбор города">Тюмень ▾</span>
+    <nav class="nav"><a href="#services">Услуги</a><a href="#masters">Мастера</a><a href="#form">Заявка</a></nav>
+  </header>
+
+  <main class="wrap">
+    <!-- ПЕРВЫЙ ЭКРАН -->
+    <section class="hero">
+      <h1>Обслуживание кофемашин в Тюмени</h1>
+      <p class="lead">Найдите частного мастера по ремонту кофемашин под вашу задачу и бюджет. Бесплатно.</p>
+      <div class="cta-row">
+        <a href="#form" class="btn btn-red">Найти мастера</a>
+        <a href="#services" class="btn btn-black">Узнать цены</a>
+      </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+<section aria-label="Преимущества">
+  <h2>Как это работает</h2>
+  <div class="adv">
+    <div class="card">
+      <div><h3>Не надо искать и звонить</h3><p>Опишите задачу — мастера пришлют предложения сами.</p></div>
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#e74c3c" opacity="0.15"/><text x="32" y="42" text-anchor="middle" font-size="30">🤝</text></svg>
+    </div>
+    <div class="card">
+      <div><h3>Сколько стоит услуга</h3><p>Укажите свой бюджет или дождитесь предложений.</p>
+        <a href="#services" class="btn btn-black" style="margin-top:10px;padding:8px 16px">Посмотреть цены</a></div>
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#e74c3c" opacity="0.15"/><text x="32" y="42" text-anchor="middle" font-size="30">💰</text></svg>
+    </div>
+    <div class="card">
+      <div><h3>Частные специалисты</h3><p>Сравните отзывы, опыт и выберите мастера.</p></div>
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#e74c3c" opacity="0.15"/><text x="32" y="42" text-anchor="middle" font-size="30">👨‍🔧</text></svg>
+    </div>
+    <div class="card">
+      <div><h3>Настоящие отзывы</h3><p>Реальные оценки после выполненных заказов.</p>
+        <a href="#masters" class="btn btn-black" style="margin-top:10px;padding:8px 16px">Смотреть</a></div>
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#e74c3c" opacity="0.15"/><text x="32" y="42" text-anchor="middle" font-size="30">💎</text></svg>
+    </div>
+    <div class="card">
+      <div><h3>Это бесплатно</h3><p>Подбор мастера и подача заявки — без комиссии.</p></div>
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#e74c3c" opacity="0.15"/><text x="32" y="42" text-anchor="middle" font-size="30">✉️</text></svg>
+    </div>
+  </div>
+</section>
+
+    <!-- СПИСОК УСЛУГ (11 позиций со скриншота) -->
+    <section id="services">
+      <h2>Цены на обслуживание кофемашин в Тюмени</h2>
+      <div class="service-list">
+        <div class="service-row"><a href="#">Обслуживание кофемашин</a><span class="price">от 2680 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Декальцинация кофемашин</a><span class="price">от 1540 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Обслуживание кофемашин Jura</a><span class="price">от 2680 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Чистка кофемашины Nespresso</a><span class="price">от 2680 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Ремонт кофемашины Delonghi</a><span class="price">от 2500 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Ремонт капсульных кофемашин</a><span class="price">от 1130 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Ремонт кофемашины Jura</a><span class="price">от 2500 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Ремонт кофемашины Krups</a><span class="price">от 2500 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Ремонт кофемашины Saeco Minuto</a><span class="price">от 2500 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Плановое обслуживание, чистка кофемашины — устранение дефекта</a><span class="price">от 2500 ₽ за усл. ›</span></div>
+        <div class="service-row"><a href="#">Ремонт встроенных кофемашин</a><span class="price">от 2770 ₽ за усл. ›</span></div>
+      </div>
+      <div class="show-more"><button>Показать ещё 5 ↓</button></div>
+    </section>
+
+    <!-- ЛУЧШИЕ МАСТЕРА -->
+    <section id="masters">
+      <h2>Лучшие мастера по ремонту в Тюмени</h2>
+      <div class="masters-summary">
+        <div class="stat"><div class="big">100%</div><div class="label">Положительных отзывов</div></div>
+        <div class="stat"><div class="big">★ 4,94</div><div class="label">Средний рейтинг</div></div>
+        <a href="#form" class="btn btn-black">Найти мастера</a>
+      </div>
+
+      <!-- Мастер 1 -->
+      <div class="master-card">
+        <div class="avatar" role="img" aria-label="Фото мастера Ильдар Б."></div>
+        <div class="info">
+          <div class="role">мастер</div>
+          <h3 class="name">Ильдар Б.</h3>
+          <div class="meta">
+            <span>⭐ 5,0</span>
+            <span>💬 25 отзывов</span>
+            <span class="badge">✅ Паспорт проверен</span>
+            <span class="badge">🛡 Гарантия</span>
+          </div>
+          <div class="review">
+            <div class="author">Анна оставила отзыв</div>
+            <div class="stars">★★★★★</div>
+            <div class="text">Мастер приехал вовремя, провёл полное обслуживание кофемашины. Всё объяснил, показал, как ухаживать. Рекомендую!</div>
+          </div>
+        </div>
+        <a href="#form" class="btn btn-black">Связаться</a>
+      </div>
+
+      <!-- Мастер 2 -->
+      <div class="master-card">
+        <div class="avatar" role="img" aria-label="Фото мастера Александр Б."></div>
+        <div class="info">
+          <div class="role">мастер</div>
+          <h3 class="name">Александр Б.</h3>
+          <div class="meta">
+            <span>⭐ 4,96</span>
+            <span>💬 95 отзывов</span>
+            <span class="badge">✅ Паспорт проверен</span>
+            <span class="badge">🛡 Гарантия</span>
+          </div>
+          <div class="review">
+            <div class="author">Павел оставил отзыв</div>
+            <div class="stars">★★★★★</div>
+            <div class="text">Быстро откликнулся, приехал с инструментом. Диагностировал поломку и устранил на месте. Цена соответствует заявленной.</div>
+          </div>
+        </div>
+        <a href="#form" class="btn btn-black">Связаться</a>
+      </div>
+    </section>
+
+    <!-- ФОРМА ЗАЯВКИ -->
+    <section id="form">
+      <h2>Оставить заявку мастеру</h2>
+      <form class="form" action="submit.php" method="POST">
+        <label for="name">Ваше имя</label>
+        <input type="text" id="name" name="name" required title="Введите имя">
+        <label for="phone">Телефон</label>
+        <input type="tel" id="phone" name="phone" pattern="[\+]?[0-9\s\-\(\)]{10,20}" required title="Формат +7...">
+        <label for="service">Услуга</label>
+        <select id="service" name="service_id" required title="Выберите услугу">
+          <option value="1">Обслуживание кофемашин (от 2680 ₽)</option>
+          <option value="2">Декальцинация кофемашин (от 1540 ₽)</option>
+          <option value="5">Ремонт кофемашины Delonghi (от 2500 ₽)</option>
+          <option value="6">Ремонт капсульных кофемашин (от 1130 ₽)</option>
+          <option value="11">Ремонт встроенных кофемашин (от 2770 ₽)</option>
+        </select>
+        <button type="submit" class="btn btn-red">Найти мастера</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap">© 2026 Profi.ru · Тюмень · Подбор частных мастеров по ремонту кофемашин</footer>
+</body>
+</html>
